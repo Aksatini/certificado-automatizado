@@ -1,0 +1,22 @@
+{
+  "name": "certificados",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "fs": "^0.0.1-security",
+    "nodemailer": "^7.0.11",
+    "pdfkit": "^0.17.2",
+    "pptxgenjs": "^4.0.1",
+    "puppeteer": "^24.33.0",
+    "sharp": "^0.34.5",
+    "xlsx": "^0.18.5"
+  }
+}

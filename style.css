@@ -1,0 +1,142 @@
+@page {
+  size: A4 landscape;
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+}
+
+.cert-wrapper {
+  width: 100%;
+  height: 100vh;
+}
+
+.cert-container {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  background-color: #ffffff;
+  background-image: url("./src/public/fundo.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  padding: 60px 90px 80px;
+  box-shadow: none;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  margin: 0 0 5px;
+  font-size: 28px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: #002855;
+  font-weight: 1;
+}
+
+.header .org {
+  font-size: 25px;
+  color: #002855;
+  line-height: 1.4;
+}
+
+.body {
+  font-size: 14px;
+  color: #002855;  
+  line-height: 1.7;
+  text-align: center;
+}
+
+.nome {
+  margin: 100px 0 24px;
+  font-size: 50px;
+  font-weight: 400;
+  font-family: "Courgette", cursive;
+  color: #002855;
+}
+
+.texto-principal {
+  max-width: 1000px;
+  margin: 0 auto;
+  font-size: 20px;
+}
+
+.palestra {
+  font-weight: 600;
+  color: #002855;
+  font-style: italic;
+}
+
+.destaque-evento {
+  font-weight: 600;
+}
+
+.local-data {
+  margin: 150px;
+  text-align: left;
+  font-size: 20px;
+  color: #002855;
+}
+
+.local-data span {
+  font-weight: 500;
+}
+
+.footer {
+  position: absolute;
+  bottom: 10px;
+  right: 200px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  color: #374151;
+}
+
+.assinatura-bloco {
+  text-align: center;
+}
+
+.assinatura-imagem {
+  width: 310px;
+  height: 165px;
+  position: absolute;
+  top: 60px;
+  right: -20px;
+}
+
+.assinatura-imagem img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.assinatura-linha {
+  width: 210px;
+  border-top: 1px solid #6b7280;
+  margin: 4px auto 4px;
+}
+
+.assinatura-nome {
+  font-size: 12px;
+  font-weight: 600;
+  color: #002855;
+  font-size: 15px;
+}
+
+.assinatura-cargo {
+  font-size: 11px;
+  color: #374151;
+  font-size: 15px;
+}
